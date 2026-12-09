@@ -116,6 +116,7 @@ main{max-width:var(--w);margin:0 auto;padding:0 24px}
 .qa{display:grid;grid-template-columns:minmax(0,1fr) 380px;gap:64px;align-items:start}
 .feedback{position:sticky;top:96px;display:flex;flex-direction:column;gap:12px;padding:28px;border-radius:14px;background:var(--panel)}.feedback h3{margin:0;font-family:var(--f-serif);font-weight:400;font-size:30px;line-height:1.05}.feedback p{margin:0;color:var(--ink2)}.feedback .actions{justify-content:flex-start;margin-top:8px}.feedback .mail{margin-top:6px;font-size:14px;color:var(--dim)}
 .navbtns{display:flex;gap:10px}
+.macnote{width:min(580px,calc(100vw - 32px));max-height:calc(100dvh - 32px);padding:32px;border:0;border-radius:18px;background:var(--bg);color:var(--ink);box-shadow:0 24px 80px rgba(20,20,19,.25)}.macnote::backdrop{background:rgba(20,20,19,.45)}.macnote h2{margin:0 0 14px;font-family:var(--f-serif);font-weight:400;font-size:32px;line-height:1.08}.macnote h2 em{color:#3f6a1f}.macnote h2:focus{outline:none}.macnote h3{margin:22px 0 8px;font-size:16px;font-weight:600}.macnote p,.macnote li{color:var(--ink2)}.macnote p{margin:0}.macnote ol,.macnote ul{margin:0;padding-left:20px;display:grid;gap:6px}.macnote ul{list-style:disc}.macnote ol{list-style:decimal}.macnote .small{margin-top:10px;font-size:14px;color:var(--dim)}.macnote .actions{justify-content:flex-start;margin-top:26px}
 
 .end{padding:140px 0 120px;text-align:center}
 .end h2{font-size:clamp(40px,5.6vw,76px);max-width:14ch;margin:0 auto}

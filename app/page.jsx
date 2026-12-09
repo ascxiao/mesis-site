@@ -1,4 +1,4 @@
-import {Download, Loop, Others, Rail} from './client'
+import {Download, Loop, MacNote, Others, Rail} from './client'
 import {REPO} from './links'
 import {Studio} from './studio'
 
@@ -147,6 +147,7 @@ export default async function Home() {
         <span><img src="/img/mesis.png" alt="" width="20" height="20" />Mesis{rel ? ` ${rel.version}` : ''}. What you make with it is yours.</span>
         <span><a href="#feedback">Feedback</a><a href={REPO} target="_blank" rel="noopener">GitHub</a><a href={`${REPO}/releases`} target="_blank" rel="noopener">Releases</a><a href="https://kaluroos.me" target="_blank" rel="noopener">kaluroos.me</a></span>
       </footer>
+      <MacNote />
     </>
   )
 }

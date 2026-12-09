@@ -40,6 +40,36 @@ export function Others() {
   return <p className="others">{os === 'phone' ? 'Mesis runs on Windows and Mac computers: ' : 'Also for '}{others.map((k, i) => <span key={k}>{i ? (i === others.length - 1 ? ' and ' : ', ') : ''}<a href={`/download/${k}`}>{SYSTEMS[k]}</a></span>)}, or <a href={DOCKER} target="_blank" rel="noopener">in a browser with Docker</a>.</p>
 }
 
+/** a Mac download starts as usual and this opens with it: macOS will warn because the app isn't notarized yet, so say why and how to open it */
+export function MacNote() {
+  const d = useRef(null)
+  useEffect(() => {
+    const open = e => { if (e.target.closest?.('a[href^="/download/mac"]')) { d.current?.showModal(); d.current?.querySelector('h2').focus() } }
+    document.addEventListener('click', open)
+    return () => document.removeEventListener('click', open)
+  }, [])
+  return (
+    <dialog ref={d} className="macnote" aria-labelledby="mn-t" onClick={e => { if (e.target === d.current) d.current.close() }}>
+      <h2 id="mn-t" tabIndex={-1}>Your Mac will ask before opening Mesis. <em>It's safe.</em></h2>
+      <p>Your download has started. The first time you open Mesis, macOS says it couldn't verify it. That's because Mesis isn't registered with Apple yet (it costs $99 a year), not because anything is wrong with it.</p>
+      <h3>To open it</h3>
+      <ol>
+        <li>Open the download and drag Mesis into Applications.</li>
+        <li>Open Mesis. When macOS warns you, click <b>Done</b>.</li>
+        <li>Go to System Settings, then Privacy &amp; Security, scroll down and click <b>Open Anyway</b>.</li>
+      </ol>
+      <p className="small">On macOS 14 or earlier, you can instead right-click Mesis in Applications and choose <b>Open</b>. You only do this once.</p>
+      <h3>Why you can trust it</h3>
+      <ul>
+        <li><b>Open source.</b> All the code is public on GitHub, for anyone to read.</li>
+        <li><b>Built in public.</b> The Mac version is built on GitHub's own Macs, straight from that public code.</li>
+        <li><b>Private.</b> Your designs never leave your computer. The only thing Mesis checks online is whether there's a new version.</li>
+      </ul>
+      <div className="actions"><button type="button" className="btn go" onClick={() => d.current.close()}>Got it</button><a className="btn plain" href={REPO} target="_blank" rel="noopener">See the code</a></div>
+    </dialog>
+  )
+}
+
 /** a sideways strip with previous / next buttons */
 export function Rail({label, children}) {
   const r = useRef(null), go = d => r.current.scrollBy({left: d * r.current.clientWidth * 0.8, behavior: 'smooth'})
