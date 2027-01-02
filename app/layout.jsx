@@ -9,11 +9,11 @@ const TITLE = 'Mesis: free 3D apparel mockups and tech packs from your own desig
 const DESC = 'Put your own artwork on real 3D garments, then export photo-ready mockups, 300 DPI print files and a factory-ready tech pack. 17 garments, no generative AI, no watermark. Free and open source for Windows and Mac.'
 
 export const metadata = {
-  metadataBase: new URL('https://mesis.kaluroos.me'),
+  metadataBase: new URL('https://mesis-beta.vercel.app'),
   title: TITLE,
   description: DESC,
   applicationName: 'Mesis',
-  authors: [{name: 'kaluroos', url: 'https://kaluroos.me'}],
+  authors: [{name: 'kaluroos', url: 'https://carlosvalderrama.vercel.app'}],
   creator: 'kaluroos',
   keywords: ['apparel mockup', '3D mockup generator', 't-shirt mockup', 'hoodie mockup', 'tech pack', 'print file', 'clothing brand', 'merch mockup', 'free mockup software', 'no AI mockup'],
   alternates: {canonical: '/'},

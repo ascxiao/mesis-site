@@ -1,6 +1,6 @@
 # Mesis website
 
-The landing page for [Mesis](https://github.com/ascxiao/mesis), live at **[mesis.kaluroos.me](https://mesis.kaluroos.me)**. The app itself is in [ascxiao/mesis](https://github.com/ascxiao/mesis).
+The landing page for [Mesis](https://github.com/ascxiao/mesis), live at **[mesis-beta.vercel.app](https://mesis-beta.vercel.app)**. The app itself is in [ascxiao/mesis](https://github.com/ascxiao/mesis).
 
 Next.js, deployed on Vercel from `main`. `npm install`, then `npm run dev`.
 

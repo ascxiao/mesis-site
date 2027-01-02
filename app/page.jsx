@@ -39,7 +39,7 @@ const FAQ = [
   ['What computer do I need?', <><b>Windows</b> 10 or 11, 64-bit, or a <b>Mac</b> on macOS 13 Ventura or later, Apple silicon or Intel.<br /><b>8 GB</b> of memory, a graphics chip with WebGL 2 (built-in graphics are fine, most computers from 2015 on), a 1280 x 720 screen and about 600 MB of disk.<br />On Linux, run it in a browser with Docker.</>, 'Windows 10 or 11 (64-bit), or macOS 13 Ventura or later on Apple silicon or Intel. 8 GB of memory, a graphics chip with WebGL 2 (built-in graphics are fine, most computers from 2015 on), a 1280 x 720 screen and about 600 MB of disk. On Linux, run it in a browser with Docker.'],
 ]
 
-const SITE = 'https://mesis.kaluroos.me'
+const SITE = 'https://mesis-beta.vercel.app'
 
 // the feedback email opens with these questions filled in
 const MAIL = 'mailto:mesis@kaluroos.me?subject=' + encodeURIComponent('Mesis feedback') + '&body=' + encodeURIComponent(`Bug or idea:
@@ -60,7 +60,7 @@ Screenshots help. Attach them if you have any.
 const LD = [
   {'@context': 'https://schema.org', '@type': 'SoftwareApplication', name: 'Mesis', url: SITE, image: SITE + '/opengraph-image.png', applicationCategory: 'DesignApplication', operatingSystem: 'Windows, macOS', isAccessibleForFree: true, license: 'https://www.gnu.org/licenses/agpl-3.0.html', downloadUrl: REPO + '/releases/latest', codeRepository: REPO,
     description: 'Desktop app that puts your own artwork on real 3D garments and exports mockups, 300 DPI print files and a factory-ready tech pack. 17 garments, no generative AI, no account, no watermark.',
-    offers: {'@type': 'Offer', price: '0', priceCurrency: 'USD'}, author: {'@type': 'Person', name: 'kaluroos', url: 'https://kaluroos.me'},
+    offers: {'@type': 'Offer', price: '0', priceCurrency: 'USD'}, author: {'@type': 'Person', name: 'kaluroos', url: 'https://carlosvalderrama.vercel.app'},
     featureList: ['17 garments: tees, tank, polo, crewneck, hoodie, jackets, cap, socks, lanyards', 'Mockups from front, three-quarter and side, plus turntable video', '300 DPI print files', 'Tech pack with placement, graded sizes S to 2XL and colorways', 'Dyes and washes, fabric textures, contrast ribs and hems, necklines', 'Team orders with names and numbers', 'Runs offline, files stay on your computer']},
   {'@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: FAQ.map(([q, a, t]) => ({'@type': 'Question', name: q, acceptedAnswer: {'@type': 'Answer', text: t || a}}))},
 ]
@@ -145,7 +145,7 @@ export default async function Home() {
 
       <footer className="foot">
         <span><img src="/img/mesis.png" alt="" width="20" height="20" />Mesis{rel ? ` ${rel.version}` : ''}. What you make with it is yours.</span>
-        <span><a href="#feedback">Feedback</a><a href={REPO} target="_blank" rel="noopener">GitHub</a><a href={`${REPO}/releases`} target="_blank" rel="noopener">Releases</a><a href="https://kaluroos.me" target="_blank" rel="noopener">kaluroos.me</a></span>
+        <span><a href="#feedback">Feedback</a><a href={REPO} target="_blank" rel="noopener">GitHub</a><a href={`${REPO}/releases`} target="_blank" rel="noopener">Releases</a><a href="https://carlosvalderrama.vercel.app" target="_blank" rel="noopener">carlosvalderrama.vercel.app</a></span>
       </footer>
       <InstallNote />
     </>
